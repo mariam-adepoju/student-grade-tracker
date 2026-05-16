@@ -1,0 +1,170 @@
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --border: #e2e8f0;
+  --highlight: #dcfce7;
+  --highlight-border: #22c55e;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+h2,
+h3 {
+  margin-top: 0;
+  color: #475569;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 2px solid var(--primary);
+}
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  transition: background 0.2s;
+}
+
+#add-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary);
+  color: white;
+  font-size: 1rem;
+}
+
+#add-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.form-section,
+.display-section,
+.stats-section {
+  margin-bottom: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background-color: #f1f5f9;
+}
+
+.delete-btn {
+  background-color: var(--danger);
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+.delete-btn:hover {
+  background-color: var(--danger-hover);
+}
+
+/* Bonus: Above Average Highlighting styles */
+tr.above-average {
+  background-color: var(--highlight) !important;
+  border-left: 4px solid var(--highlight-border);
+}
+
+.stats-section {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.stats-section p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+}
+
+#average-grade {
+  color: var(--primary);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.badge {
+  width: 16px;
+  height: 16px;
+  background-color: var(--highlight);
+  border: 1px solid var(--highlight-border);
+  display: inline-block;
+  margin-right: 8px;
+  border-radius: 4px;
+}
+
+.error-msg {
+  color: #ef4444;
+  font-size: 0.825rem;
+  margin-top: 4px;
+  font-weight: 500;
+  display: block;
+  min-height: 18px;
+}

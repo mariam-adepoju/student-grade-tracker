@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Grade Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Grade Tracker</h1>
+      <section class="form-section">
+        <h2>Add a Student</h2>
+        <form id="grade-form" novalidate>
+          <div class="input-group">
+            <label for="student-name">Student Name</label>
+            <input
+              type="text"
+              id="student-name"
+              placeholder="Enter full name"
+              required
+            />
+            <span id="name-error" class="error-msg"></span>
+          </div>
+          <div class="input-group">
+            <label for="student-grade">Grade (0 - 100)</label>
+            <input
+              type="number"
+              id="student-grade"
+              min="0"
+              max="100"
+              placeholder="Enter grade"
+              required
+            />
+            <span id="grade-error" class="error-msg"></span>
+          </div>
+          <button type="submit" id="add-btn">Add Student</button>
+        </form>
+      </section>
+      <p id="errorMessage"></p>
+
+      <!-- data display section -->
+      <section class="display-section">
+        <h2>Student Records</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Student Name</th>
+                <th>Grade</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="student-list">
+              <!-- dynamically generated rows will appear here -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <h3>Class Statistics</h3>
+        <p>Average Grade: <span id="average-grade">0.00</span></p>
+        <div class="legend">
+          <span class="badge above-avg-badge"></span> Above Class Average
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
