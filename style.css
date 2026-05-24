@@ -121,7 +121,7 @@ th {
   background-color: var(--danger-hover);
 }
 
-/* Bonus: Above Average Highlighting styles */
+/* Above Average Highlighting styles */
 tr.above-average {
   background-color: var(--highlight) !important;
   border-left: 4px solid var(--highlight-border);

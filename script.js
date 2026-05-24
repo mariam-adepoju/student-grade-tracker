@@ -36,26 +36,25 @@ function updateUI() {
         if (students.length > 1 && student.grade > average) {
             row.classList.add('above-average');
         }
-        row.innerHTML = `
-            <td>${escapeHTML(student.name)}</td>
-            <td>${student.grade}</td>
-            <td>
-                <button class="delete-btn" data-id="${student.id}">
-                    Delete
-                </button>
-            </td>
-        `;
+        // create name cell, grade cell, and action cell with delete button
+        const nameCell = document.createElement('td');
+        nameCell.textContent = student.name;
+        const gradeCell = document.createElement('td');
+        gradeCell.textContent = student.grade;
+        const actionCell = document.createElement('td');
+        const deleteBtn = document.createElement('button');
+        deleteBtn.textContent = 'Delete';
+        deleteBtn.className = 'delete-btn';
+        deleteBtn.dataset.id = student.id;
+        //append cells to row and row to container
+        row.appendChild(nameCell);
+        row.appendChild(gradeCell);
+        actionCell.appendChild(deleteBtn);
+        row.appendChild(actionCell);
         studentListContainer.appendChild(row);
     });
     // Save changes to local storage
     localStorage.setItem('students', JSON.stringify(students));
-}
-
-// Helper to escape special characters and prevent XSS injections via name strings
-function escapeHTML(str) {
-    const div = document.createElement('div');
-    div.textContent = str;
-    return div.innerHTML;
 }
 
 // Event Handling: Form Submission
